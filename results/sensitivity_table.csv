@@ -1,0 +1,5 @@
+scenario,description,irr_pct,npv_gbp
+Baseline,Current assumptions,-25.7,-36345798.12
+CAPEX +20%,CAPEX 48M (was 40M),-27.46,-44345798.12
+Spreads -10%,Avg price spread 10% lower,-27.32,-36895555.32
+Efficiency 80%,Round-trip efficiency 80% (was 85%),-28.96,-37381512.67

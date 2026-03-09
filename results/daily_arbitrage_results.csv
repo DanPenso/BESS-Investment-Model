@@ -1,0 +1,4 @@
+date,avg_charge_price_gbp_mwh,avg_discharge_price_gbp_mwh,charge_cost_gbp,discharge_revenue_gbp,gross_profit_gbp,charge_periods,discharge_periods
+2026-03-08,68.66,100.67,6865.83,8556.81,1690.98,"[45, 46, 47, 48]","[40, 41, 42, 43]"
+2026-03-09,50.96,128.76,5095.5,10944.51,5849.01,"[7, 8, 9, 10]","[36, 37, 38, 39]"
+2026-03-10,51.6,63.44,5159.7,5392.41,232.71,"[7, 8, 9, 10]","[1, 2, 3, 4]"
